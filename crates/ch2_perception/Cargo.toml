@@ -1,0 +1,10 @@
+[package]
+name = "ch2_perception"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Chapter II (II.1-28, [M80-M93]): Perception - Things and Illusoriness"
+
+[dependencies]
+dialectic = { path = "../dialectic" }

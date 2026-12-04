@@ -1,0 +1,10 @@
+[package]
+name = "ch1_sense_certainty"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Chapter I (I.1-24, [M70-M79]): Sense-Certainty - The This and Meaning"
+
+[dependencies]
+dialectic = { path = "../dialectic" }

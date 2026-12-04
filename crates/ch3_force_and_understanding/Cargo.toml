@@ -1,0 +1,10 @@
+[package]
+name = "ch3_force_and_understanding"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Chapter III (III.1-60, [M94-M120]): Force and Understanding, Appearance and the Supersensuous World"
+
+[dependencies]
+dialectic = { path = "../dialectic" }
