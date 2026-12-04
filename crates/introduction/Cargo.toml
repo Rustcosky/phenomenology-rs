@@ -1,0 +1,10 @@
+[package]
+name = "introduction"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Introduction (In.1-28, [M58-M69]): Instrument/Medium Critique, Immanent Criterion, Determinate Negation"
+
+[dependencies]
+dialectic = { path = "../dialectic" }

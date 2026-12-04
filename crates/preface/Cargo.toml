@@ -1,0 +1,10 @@
+[package]
+name = "preface"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Preface (P.1-100, [M3-M57]): Science, Substance as Subject, Speculative Proposition"
+
+[dependencies]
+dialectic = { path = "../dialectic" }
