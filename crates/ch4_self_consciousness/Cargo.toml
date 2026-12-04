@@ -1,0 +1,10 @@
+[package]
+name = "ch4_self_consciousness"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Chapter IV (IV.1-95, [M121-M157]): Self-Certainty Truth - Desire, Mastery/Servitude, Stoicism/Skepticism/Unhappy"
+
+[dependencies]
+dialectic = { path = "../dialectic" }
