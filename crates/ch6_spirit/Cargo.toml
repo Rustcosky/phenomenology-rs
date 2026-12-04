@@ -1,0 +1,10 @@
+[package]
+name = "ch6_spirit"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Chapter VI (VI.1-396, [M289-M443]): Spirit - Ethical Life, Self-Estranged Culture/Terror, Morality/Forgiveness"
+
+[dependencies]
+dialectic = { path = "../dialectic" }
