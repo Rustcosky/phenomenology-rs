@@ -1,0 +1,10 @@
+[package]
+name = "ch5_reason"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Chapter V (V.1-331, [M158-M288]): Reason - Observational, Active, Individuality"
+
+[dependencies]
+dialectic = { path = "../dialectic" }
