@@ -1,0 +1,10 @@
+[package]
+name = "ch8_absolute_knowing"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Chapter VIII (VIII.1-44, [M517-M531]): Absolute Knowing"
+
+[dependencies]
+dialectic = { path = "../dialectic" }
