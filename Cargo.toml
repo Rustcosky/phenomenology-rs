@@ -1,0 +1,43 @@
+[workspace]
+resolver = "2"
+members = [
+    ".",
+    "crates/dialectic",
+    "crates/preface",
+    "crates/introduction",
+    "crates/ch1_sense_certainty",
+    "crates/ch2_perception",
+    "crates/ch3_force_and_understanding",
+    "crates/ch4_self_consciousness",
+    "crates/ch5_reason",
+    "crates/ch6_spirit",
+    "crates/ch7_religion",
+    "crates/ch8_absolute_knowing",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+authors = ["G. W. F. Hegel (1807)", "Translated into Rust from Fuss & Dobbins (2019)"]
+license = "MIT"
+
+[package]
+name = "phenomenology_of_spirit"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "G. W. F. Hegel's Phenomenology of Spirit, rewritten in Rust as a type-checked executable dialectic."
+
+[dependencies]
+dialectic = { path = "crates/dialectic" }
+preface = { path = "crates/preface" }
+introduction = { path = "crates/introduction" }
+ch1_sense_certainty = { path = "crates/ch1_sense_certainty" }
+ch2_perception = { path = "crates/ch2_perception" }
+ch3_force_and_understanding = { path = "crates/ch3_force_and_understanding" }
+ch4_self_consciousness = { path = "crates/ch4_self_consciousness" }
+ch5_reason = { path = "crates/ch5_reason" }
+ch6_spirit = { path = "crates/ch6_spirit" }
+ch7_religion = { path = "crates/ch7_religion" }
+ch8_absolute_knowing = { path = "crates/ch8_absolute_knowing" }

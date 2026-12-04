@@ -1,0 +1,9 @@
+[package]
+name = "dialectic"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Core Hegelian ontological and dialectical primitives for the Rust Phenomenology of Spirit."
+
+[dependencies]
