@@ -1,0 +1,10 @@
+[package]
+name = "ch7_religion"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Chapter VII (VII.1-190, [M444-M516]): Religion - Natural, Art-Religion, Manifest Religion"
+
+[dependencies]
+dialectic = { path = "../dialectic" }
